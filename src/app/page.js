@@ -3,8 +3,8 @@
 import { useState,useEffect } from 'react';
 import './globals.css';
 
-const kitchenStaff = ['정민', '종혁', '대니', '유승', '나영', '사장님'];
-const serverStaff = ['로라', '민재', '민디', '은영', '리']
+const kitchenStaff = ['정민', '종혁', '대니', '레오', '나영', '진숙', '사장님'];
+const serverStaff = ['로라', '주현', '민디', '은영', '리']
 ;
 
 export default function TipCalculator() {

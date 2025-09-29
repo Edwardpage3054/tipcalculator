@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 @tailwind base;
 @tailwind components;
@@ -51,4 +51,87 @@
 
 body {
   background-color: #f7ddf3;
+} */
+
+/* Tailwind 및 할로윈 테마 적용 CSS */
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 전체 배경: 밤 느낌 + 패턴 가능 */
+body {
+  background-color: #1a1a1a; /* 어두운 배경 */
+  color: #f9f9f9; /* 글자 밝게 */
+  background-image: url('/images/halloween-bg.png'); /* 배경 이미지 넣을 경우 */
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* 중앙 컨테이너 */
+.container {
+  @apply p-6 max-w-xl mx-auto space-y-6 bg-orange-900 rounded-xl shadow-lg;
+}
+
+/* 제목 */
+.heading {
+  @apply text-2xl font-bold text-yellow-300;
+}
+.heading::before {
+  content: "🎃 "; /* 호박 아이콘 */
+  font-size: 2rem; /* 기존보다 크게 */
+  margin-right: 0.5rem; /* 글자와 제목 사이 간격 */
+  vertical-align: middle; /* 세로 정렬 */
+}
+
+/* 입력 그룹 */
+.input-group {
+  @apply space-y-2;
+}
+
+.input {
+  @apply w-full border p-2 rounded bg-gray-800 text-white placeholder-gray-400;
+}
+
+/* 섹션 제목 */
+.section-title {
+  @apply font-semibold mb-2 text-purple-300;
+}
+.section-title::before {
+  content: "🕸️ "; /* 거미줄 아이콘 */
+}
+
+/* 버튼 그룹 */
+.button-group {
+  @apply flex gap-2 flex-wrap;
+}
+
+.person-button {
+  @apply px-4 py-2 rounded-lg border bg-orange-700 text-white cursor-pointer transition-transform duration-300 hover:bg-orange-500 hover:scale-105;
+}
+
+/* 선택된 버튼 */
+.selected-kitchen {
+  @apply bg-purple-700 text-white;
+}
+
+.selected-server {
+  @apply bg-green-900 text-white;
+}
+
+/* 결과 박스 */
+.result-box {
+  @apply bg-gray-800 text-white p-4 rounded-xl space-y-2 shadow-md;
+}
+
+/* 팝업 */
+.popup {
+  @apply fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 
+    bg-black border border-orange-700 shadow-xl p-6 rounded-xl z-50 w-[300px];
+}
+
+/* 기타 효과 */
+input:focus {
+  @apply outline-none ring-2 ring-orange-500;
 }
