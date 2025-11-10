@@ -15,7 +15,7 @@ export default function RootLayout({ children }) {
         {children}
 <p className="mt-6 flex justify-between px-5 text-sm text-gray-500">
   <span>Created By Tony Park</span>
-  <span>V 1.0.1</span>
+  <span>V 1.0.2<br/>Christmas Edition</span>
 </p>
       </body>
     </html>
